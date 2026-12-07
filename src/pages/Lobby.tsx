@@ -36,7 +36,7 @@ export default function Lobby() {
           <em>hung like a museum show.</em>
         </h1>
         <p className="lede">
-          Give us six to twelve moments from your 2026: the trip, the move, the small Tuesday that changed everything. Our AI curator titles the
+          Give us four to twelve moments from your 2026: the trip, the move, the small Tuesday that changed everything. Our AI curator titles the
           exhibition, writes the wall text, groups your year into rooms, writes a placard for every work and commissions an abstract piece for each
           one. Friends sign the guestbook.
         </p>
