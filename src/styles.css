@@ -116,7 +116,7 @@ input:focus, textarea:focus, select:focus { outline: 2px solid var(--ink); outli
 .room { padding: 56px 0 24px; border-top: 1px solid var(--line); background: radial-gradient(ellipse 60% 220px at 50% 0, #fffdf6 0%, transparent 100%); }
 .room-n { color: var(--red); text-transform: uppercase; letter-spacing: 0.14em; }
 .room-intro { font-family: var(--serif); font-size: 1.35rem; color: var(--ink-2); max-width: 36em; }
-.wall { display: flex; gap: 56px; overflow-x: auto; padding: 36px max(28px, calc((100vw - 1180px) / 2 + 28px)) 40px; scroll-snap-type: x mandatory; scrollbar-width: thin; }
+.wall { display: flex; gap: 56px; overflow-x: auto; padding: 36px max(28px, calc((100vw - 1180px) / 2 + 28px)) 40px; scroll-snap-type: x proximity; scroll-padding-left: max(28px, calc((100vw - 1180px) / 2 + 28px)); scrollbar-width: thin; }
 .piece { flex: 0 0 auto; display: grid; grid-template-columns: 300px 260px; gap: 28px; align-items: end; margin: 0; scroll-snap-align: start; }
 .piece.center { grid-template-columns: 380px 280px; }
 .frame { position: relative; background: var(--white); padding: 22px; border: 10px solid #1b1a18; box-shadow: 0 30px 40px -26px rgba(0,0,0,.55), 0 2px 0 #000 inset; }

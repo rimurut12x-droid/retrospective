@@ -55,7 +55,8 @@ Use only what the moments say; you may interpret, but never invent events, peopl
 - "curator_note": one dry, affectionate sentence signed by the curator, max 25 words.
 - "rooms": group the works into 2 to 4 rooms by theme (not by month). Each room has a "name" (2 to 4 words) and an "intro" (1 to 2 sentences). "works" lists the moment indexes in hanging order. Every index appears in exactly one room.
 - "works": one per moment, same "index". "title" is the artwork title (1 to 6 words, may be playful). "medium" is a museum-style medium line made of the moment's real materials (e.g. "Airport floor, borrowed charger, 4 a.m. light"). "placard" is 2 to 3 sentences that make the small moment feel significant. "palette" and "motif" pick the abstract artwork's look to match the feeling. "mood" is 0 (quiet, heavy) to 100 (bright, wild).
-- "centerpiece": the index of the moment the year was secretly about.`,
+- "centerpiece": the index of the moment the year was secretly about.
+Keep it tight: placards max 60 words, room intros max 35 words. Output each work exactly once.`,
     `Artist: ${input.artist}
 Year: ${input.year}
 Moments:
@@ -79,7 +80,7 @@ ${input.moments.map((m, i) => `${i}. [${MONTHS[m.month - 1]}] ${m.text}`).join("
         }),
       },
     }),
-    4000,
+    7000,
   );
 }
 
