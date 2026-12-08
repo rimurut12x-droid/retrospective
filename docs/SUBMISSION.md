@@ -21,7 +21,7 @@ After the deadline: no production deploys to this site until winners are announc
 | Code link (optional) | https://github.com/rimurut12x-droid/retrospective |
 | Test credentials | Not needed. No login. Demo show: https://retrospective-2026.netlify.app/x/sam-rivera-2026-8c9653 · Lobby with the Collective Wing: https://retrospective-2026.netlify.app |
 | Primitive screenshot | docs/retrospective-gallery.png |
-| Demo video (if asked) | (YouTube link after upload) |
+| Demo video (if asked) | https://youtu.be/g6BCJXtaR68 |
 | X handle (if asked) | @0xmaxzz |
 
 ## "How your app uses the primitive" (paste)

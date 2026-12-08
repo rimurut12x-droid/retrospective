@@ -4,6 +4,8 @@
 
 Live: **https://retrospective-2026.netlify.app** · Walk through a demo show: [Small Hours, Long Light](https://retrospective-2026.netlify.app/x/sam-rivera-2026-8c9653)
 
+**Demo video:** https://youtu.be/g6BCJXtaR68
+
 Built for **Netlify Unwrapped 2026, week 2 (year in review)** on **Netlify Database** and **Netlify AI Gateway**.
 
 ## The idea
